@@ -51,13 +51,13 @@ Typical video: 0.4 views/day
 
 ## Playbook (what the AI has learned)
 
-Double down on iconic Minecraft crafting and milestone mechanics, avoiding niche mob drop trivia.
-Focus science quizzes on relatable biology and nature questions, avoiding overdone planetary trivia.
-Limit math shorts to multi-digit addition challenges; eliminate percentages and subtraction.
-Keep difficulty strictly easy and universally recognizable, dropping medium-level obscurities.
-Frame animal quizzes around simple 3-choice concepts like diet rather than crowded multi-choice taxonomy.
-Format titles as direct "What..." questions or the proven "Quick maths:" challenge hook.
-Limit multiple-choice questions to 3 or 4 clear options to keep viewer participation frictionless.
+Prioritize iconic Minecraft milestone and crafting mechanics over niche mob drops or medium-tier trivia.
+Focus science quizzes on relatable biology and nature rather than planetary or space facts.
+Limit math shorts strictly to multi-digit addition; eliminate subtraction and percentage challenges entirely.
+Frame animal quizzes around simple 3-option diet questions (carnivore/herbivore/omnivore) rather than crowded 5-option taxonomy.
+Keep all content strictly easy and universally recognizable, avoiding medium-difficulty obscurities.
+Title videos using direct "What..." questions or the high-performing "Quick maths:" challenge hook.
+Limit multiple-choice questions to 3 or 4 clear choices to keep viewer participation frictionless.
 Strictly exclude all quizzes regarding countries, capitals, continents, and flags.
 
 ## What other quiz channels are doing
