@@ -4,6 +4,7 @@ Typical video: 0.4 views/day
 
 | Verdict | Views | Watched % | Likes | Format | Question |
 |---|---|---|---|---|---|
+| - | - | - | - | odd_one_out/minecraft | Which block does NOT belong? |
 | - | - | - | - | multiple_choice/animals | What is a baby hen called? |
 | - | - | - | - | multiple_choice/animals | What is a baby cow called? |
 | - | - | - | - | multiple_choice/animals | What is a baby horse called? |
@@ -43,7 +44,6 @@ Typical video: 0.4 views/day
 | - | - | - | - | multiple_choice/animals | What is a baby sheep called? |
 | - | - | - | - | multiple_choice/science | What is the chemical symbol for Iron? |
 | - | - | - | - | multiple_choice/minecraft | Which Minecraft mob drops a ghast tear? |
-| - | - | - | - | multiple_choice/animals | Is a horse a carnivore, herbivore or omnivore? |
 
 ## Latest comments
 
@@ -51,14 +51,14 @@ Typical video: 0.4 views/day
 
 ## Playbook (what the AI has learned)
 
-Double down on iconic Minecraft crafting and milestone mechanics, avoiding niche mob drop trivia.
-Focus science quizzes on relatable biology and nature questions, avoiding overdone planetary trivia.
-Limit math shorts to multi-digit addition challenges; eliminate percentages and subtraction.
-Keep difficulty strictly easy and universally recognizable, dropping medium-level obscurities.
-Frame animal quizzes around simple 3-choice concepts like diet rather than crowded multi-choice taxonomy.
-Format titles as direct "What..." questions or the proven "Quick maths:" challenge hook.
-Limit multiple-choice questions to 3 or 4 clear options to keep viewer participation frictionless.
-Strictly exclude all quizzes regarding countries, capitals, continents, and flags.
+Prioritize iconic Minecraft milestone mechanics and crafting over specific mob drops.
+Focus science quizzes on fundamental plant biology and nature rather than solar system trivia.
+Restrict math questions to multi-digit addition; eliminate subtraction and percentage problems.
+Keep questions strictly easy and universally familiar, abandoning medium-difficulty trivia.
+Frame animal quizzes around simple 3-choice diet categories rather than crowded taxonomy questions.
+Hook viewers with direct "What..." questions or the "Quick maths: what is..." format.
+Limit multiple-choice options to 3 or 4 choices to ensure instant viewer comprehension.
+Strictly exclude all content about countries, capitals, continents, and flags.
 
 ## What other quiz channels are doing
 

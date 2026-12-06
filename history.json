@@ -802,10 +802,20 @@
    "difficulty": "easy",
    "title": "What is a baby hen called?",
    "id": null
+  },
+  {
+   "n": 75,
+   "hook": "Which block does NOT belong?",
+   "type": "odd_one_out",
+   "emoji": "",
+   "format": "odd_one_out/minecraft",
+   "difficulty": "hard",
+   "title": "Boss Level Minecraft: Which Block Doesn't Belong?",
+   "id": null
   }
  ],
- "playbook": "Double down on iconic Minecraft crafting and milestone mechanics, avoiding niche mob drop trivia.\nFocus science quizzes on relatable biology and nature questions, avoiding overdone planetary trivia.\nLimit math shorts to multi-digit addition challenges; eliminate percentages and subtraction.\nKeep difficulty strictly easy and universally recognizable, dropping medium-level obscurities.\nFrame animal quizzes around simple 3-choice concepts like diet rather than crowded multi-choice taxonomy.\nFormat titles as direct \"What...\" questions or the proven \"Quick maths:\" challenge hook.\nLimit multiple-choice questions to 3 or 4 clear options to keep viewer participation frictionless.\nStrictly exclude all quizzes regarding countries, capitals, continents, and flags.",
- "playbook_at": 60,
+ "playbook": "Prioritize iconic Minecraft milestone mechanics and crafting over specific mob drops.\nFocus science quizzes on fundamental plant biology and nature rather than solar system trivia.\nRestrict math questions to multi-digit addition; eliminate subtraction and percentage problems.\nKeep questions strictly easy and universally familiar, abandoning medium-difficulty trivia.\nFrame animal quizzes around simple 3-choice diet categories rather than crowded taxonomy questions.\nHook viewers with direct \"What...\" questions or the \"Quick maths: what is...\" format.\nLimit multiple-choice options to 3 or 4 choices to ensure instant viewer comprehension.\nStrictly exclude all content about countries, capitals, continents, and flags.",
+ "playbook_at": 74,
  "intel": "",
  "intel_at": "2026-11-03T17:37:17Z"
 }
