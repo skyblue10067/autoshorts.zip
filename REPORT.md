@@ -1,6 +1,6 @@
 # Channel report
 
-Typical video: 0.4 views/day
+Typical video: 0.3 views/day
 
 | Verdict | Views | Watched % | Likes | Format | Question |
 |---|---|---|---|---|---|
