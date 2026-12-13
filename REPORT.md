@@ -4,6 +4,7 @@ Typical video: 0.3 views/day
 
 | Verdict | Views | Watched % | Likes | Format | Question |
 |---|---|---|---|---|---|
+| - | - | - | - | multiple_choice/science | What green pigment gives plant leaves their color? |
 | - | - | - | - | odd_one_out/minecraft | Which block does NOT belong? |
 | - | - | - | - | multiple_choice/animals | What is a baby hen called? |
 | - | - | - | - | multiple_choice/animals | What is a baby cow called? |
@@ -43,7 +44,6 @@ Typical video: 0.3 views/day
 | - | - | - | - | multiple_choice/minecraft | Which Minecraft mob drops a shulker shell? |
 | - | - | - | - | multiple_choice/animals | What is a baby sheep called? |
 | - | - | - | - | multiple_choice/science | What is the chemical symbol for Iron? |
-| - | - | - | - | multiple_choice/minecraft | Which Minecraft mob drops a ghast tear? |
 
 ## Latest comments
 
