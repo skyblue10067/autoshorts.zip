@@ -832,6 +832,16 @@
    "difficulty": "easy",
    "title": "Only Real Minecraft Players Know This! \u26cf\ufe0f",
    "id": null
+  },
+  {
+   "n": 78,
+   "hook": "Which movie is this?",
+   "type": "emoji_guess",
+   "emoji": "\ud83e\udd81\ud83d\udc51",
+   "format": "emoji_guess/movies",
+   "difficulty": "easy",
+   "title": "Guess the Movie by Emoji! \ud83e\udd81\ud83d\udc51",
+   "id": null
   }
  ],
  "playbook": "Prioritize iconic Minecraft milestone mechanics and crafting over specific mob drops.\nFocus science quizzes on fundamental plant biology and nature rather than solar system trivia.\nRestrict math questions to multi-digit addition; eliminate subtraction and percentage problems.\nKeep questions strictly easy and universally familiar, abandoning medium-difficulty trivia.\nFrame animal quizzes around simple 3-choice diet categories rather than crowded taxonomy questions.\nHook viewers with direct \"What...\" questions or the \"Quick maths: what is...\" format.\nLimit multiple-choice options to 3 or 4 choices to ensure instant viewer comprehension.\nStrictly exclude all content about countries, capitals, continents, and flags.",

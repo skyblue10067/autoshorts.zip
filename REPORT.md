@@ -4,6 +4,7 @@ Typical video: 0.3 views/day
 
 | Verdict | Views | Watched % | Likes | Format | Question |
 |---|---|---|---|---|---|
+| - | - | - | - | emoji_guess/movies | Which movie is this? |
 | - | - | - | - | multiple_choice/minecraft | What is the minimum pickaxe needed to mine Diamonds? |
 | - | - | - | - | multiple_choice/science | What green pigment gives plant leaves their color? |
 | - | - | - | - | odd_one_out/minecraft | Which block does NOT belong? |
@@ -43,7 +44,6 @@ Typical video: 0.3 views/day
 | - | - | - | - | multiple_choice/animals | Is a shark a carnivore, herbivore or omnivore? |
 | - | - | - | - | multiple_choice/animals | Is a crocodile a fish, mammal, bird, reptile or amphibian? |
 | - | - | - | - | multiple_choice/minecraft | Which Minecraft mob drops a shulker shell? |
-| - | - | - | - | multiple_choice/animals | What is a baby sheep called? |
 
 ## Latest comments
 
