@@ -842,10 +842,20 @@
    "difficulty": "easy",
    "title": "Guess the Movie by Emoji! \ud83e\udd81\ud83d\udc51",
    "id": null
+  },
+  {
+   "n": 79,
+   "hook": "What happens if you sleep in a bed in the Nether?",
+   "type": "multiple_choice",
+   "emoji": "",
+   "format": "multiple_choice/minecraft",
+   "difficulty": "easy",
+   "title": "Minecraft Quiz: Nether Bed Trick! \ud83d\udca5",
+   "id": null
   }
  ],
- "playbook": "Prioritize iconic Minecraft milestone mechanics and crafting over specific mob drops.\nFocus science quizzes on fundamental plant biology and nature rather than solar system trivia.\nRestrict math questions to multi-digit addition; eliminate subtraction and percentage problems.\nKeep questions strictly easy and universally familiar, abandoning medium-difficulty trivia.\nFrame animal quizzes around simple 3-choice diet categories rather than crowded taxonomy questions.\nHook viewers with direct \"What...\" questions or the \"Quick maths: what is...\" format.\nLimit multiple-choice options to 3 or 4 choices to ensure instant viewer comprehension.\nStrictly exclude all content about countries, capitals, continents, and flags.",
- "playbook_at": 74,
+ "playbook": "Prioritize iconic Minecraft milestone mechanics and crafting over specific mob drops.\nFocus science quizzes on fundamental plant biology and nature rather than solar system trivia.\nRestrict math questions strictly to multi-digit addition; avoid subtraction and percentages.\nKeep question difficulty strictly easy and universally accessible, abandoning medium-level trivia.\nFrame animal quizzes around simple 3-choice diet categories rather than crowded taxonomy questions.\nHook viewers using direct \"What...\" phrasing or the proven \"Quick maths: what is...\" opening.\nLimit multiple-choice options to 3 or 4 choices to ensure instant readability on mobile screens.\nStrictly exclude all content about countries, capitals, continents, and flags.",
+ "playbook_at": 78,
  "intel": "",
  "intel_at": "2026-11-03T17:37:17Z"
 }

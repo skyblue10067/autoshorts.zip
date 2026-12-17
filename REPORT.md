@@ -4,6 +4,7 @@ Typical video: 0.3 views/day
 
 | Verdict | Views | Watched % | Likes | Format | Question |
 |---|---|---|---|---|---|
+| - | - | - | - | multiple_choice/minecraft | What happens if you sleep in a bed in the Nether? |
 | - | - | - | - | emoji_guess/movies | Which movie is this? |
 | - | - | - | - | multiple_choice/minecraft | What is the minimum pickaxe needed to mine Diamonds? |
 | - | - | - | - | multiple_choice/science | What green pigment gives plant leaves their color? |
@@ -43,7 +44,6 @@ Typical video: 0.3 views/day
 | - | - | - | - | multiple_choice/minecraft | Which Minecraft mob drops a prismarine shard? |
 | - | - | - | - | multiple_choice/animals | Is a shark a carnivore, herbivore or omnivore? |
 | - | - | - | - | multiple_choice/animals | Is a crocodile a fish, mammal, bird, reptile or amphibian? |
-| - | - | - | - | multiple_choice/minecraft | Which Minecraft mob drops a shulker shell? |
 
 ## Latest comments
 
@@ -53,11 +53,11 @@ Typical video: 0.3 views/day
 
 Prioritize iconic Minecraft milestone mechanics and crafting over specific mob drops.
 Focus science quizzes on fundamental plant biology and nature rather than solar system trivia.
-Restrict math questions to multi-digit addition; eliminate subtraction and percentage problems.
-Keep questions strictly easy and universally familiar, abandoning medium-difficulty trivia.
+Restrict math questions strictly to multi-digit addition; avoid subtraction and percentages.
+Keep question difficulty strictly easy and universally accessible, abandoning medium-level trivia.
 Frame animal quizzes around simple 3-choice diet categories rather than crowded taxonomy questions.
-Hook viewers with direct "What..." questions or the "Quick maths: what is..." format.
-Limit multiple-choice options to 3 or 4 choices to ensure instant viewer comprehension.
+Hook viewers using direct "What..." phrasing or the proven "Quick maths: what is..." opening.
+Limit multiple-choice options to 3 or 4 choices to ensure instant readability on mobile screens.
 Strictly exclude all content about countries, capitals, continents, and flags.
 
 ## What other quiz channels are doing
