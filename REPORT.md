@@ -4,6 +4,7 @@ Typical video: 0.3 views/day
 
 | Verdict | Views | Watched % | Likes | Format | Question |
 |---|---|---|---|---|---|
+| - | - | - | - | multiple_choice/minecraft | What is placed to respawn the Ender Dragon? |
 | - | - | - | - | multiple_choice/minecraft | What happens if you sleep in a bed in the Nether? |
 | - | - | - | - | emoji_guess/movies | Which movie is this? |
 | - | - | - | - | multiple_choice/minecraft | What is the minimum pickaxe needed to mine Diamonds? |
@@ -43,7 +44,6 @@ Typical video: 0.3 views/day
 | - | - | - | - | multiple_choice/science | What is the chemical symbol for Sodium? |
 | - | - | - | - | multiple_choice/minecraft | Which Minecraft mob drops a prismarine shard? |
 | - | - | - | - | multiple_choice/animals | Is a shark a carnivore, herbivore or omnivore? |
-| - | - | - | - | multiple_choice/animals | Is a crocodile a fish, mammal, bird, reptile or amphibian? |
 
 ## Latest comments
 
