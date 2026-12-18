@@ -4,6 +4,7 @@ Typical video: 0.3 views/day
 
 | Verdict | Views | Watched % | Likes | Format | Question |
 |---|---|---|---|---|---|
+| - | - | - | - | clue_guess/anime | Orange jumpsuit. Loves ramen. Wants to be Hokage. Who is it? |
 | - | - | - | - | multiple_choice/minecraft | What is placed to respawn the Ender Dragon? |
 | - | - | - | - | multiple_choice/minecraft | What happens if you sleep in a bed in the Nether? |
 | - | - | - | - | emoji_guess/movies | Which movie is this? |
@@ -43,7 +44,6 @@ Typical video: 0.3 views/day
 | - | - | - | - | multiple_choice/animals | What is a baby dog called? |
 | - | - | - | - | multiple_choice/science | What is the chemical symbol for Sodium? |
 | - | - | - | - | multiple_choice/minecraft | Which Minecraft mob drops a prismarine shard? |
-| - | - | - | - | multiple_choice/animals | Is a shark a carnivore, herbivore or omnivore? |
 
 ## Latest comments
 
