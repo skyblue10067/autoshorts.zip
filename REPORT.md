@@ -4,6 +4,7 @@ Typical video: 0.3 views/day
 
 | Verdict | Views | Watched % | Likes | Format | Question |
 |---|---|---|---|---|---|
+| - | - | - | - | multiple_choice/roblox | What is the iconic Roblox death sound? |
 | - | - | - | - | multiple_choice/science | What process do plants use to make food from sunlight? |
 | - | - | - | - | multiple_choice/minecraft | What block is crafted with obsidian, diamonds, and a book? |
 | - | - | - | - | clue_guess/anime | Orange jumpsuit. Loves ramen. Wants to be Hokage. Who is it? |
@@ -43,7 +44,6 @@ Typical video: 0.3 views/day
 | - | - | - | - | multiple_choice/animals | Is a cow a carnivore, herbivore or omnivore? |
 | - | - | - | - | multiple_choice/animals | Is a dolphin a fish, mammal, bird, reptile or amphibian? |
 | - | - | - | - | multiple_choice/minecraft | Which Minecraft mob drops an ender pearl? |
-| - | - | - | - | multiple_choice/animals | What is a baby dog called? |
 
 ## Latest comments
 
