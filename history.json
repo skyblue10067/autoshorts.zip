@@ -902,6 +902,16 @@
    "difficulty": "easy",
    "title": "Only Real Gamers Know This Sound! \ud83c\udfae",
    "id": null
+  },
+  {
+   "n": 85,
+   "hook": "What block is crafted with a Nether Star, obsidian, and glass?",
+   "type": "multiple_choice",
+   "emoji": "",
+   "format": "multiple_choice/minecraft",
+   "difficulty": "hard",
+   "title": "Boss Level Minecraft Quiz! \u2b50",
+   "id": null
   }
  ],
  "playbook": "Prioritize iconic Minecraft milestone mechanics and crafting over specific mob drops.\nFocus science quizzes on fundamental plant biology and nature rather than solar system trivia.\nRestrict math questions strictly to multi-digit addition; avoid subtraction and percentages.\nKeep question difficulty strictly easy and universally accessible, abandoning medium-level trivia.\nFrame animal quizzes around simple 3-choice diet categories rather than crowded taxonomy questions.\nHook viewers using direct \"What...\" phrasing or the proven \"Quick maths: what is...\" opening.\nLimit multiple-choice options to 3 or 4 choices to ensure instant readability on mobile screens.\nStrictly exclude all content about countries, capitals, continents, and flags.",
