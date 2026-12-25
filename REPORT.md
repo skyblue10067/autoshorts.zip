@@ -4,6 +4,7 @@ Typical video: 0.3 views/day
 
 | Verdict | Views | Watched % | Likes | Format | Question |
 |---|---|---|---|---|---|
+| - | - | - | - | multiple_choice/minecraft | What item is used to tame a wild wolf in Minecraft? |
 | - | - | - | - | multiple_choice/minecraft | What block is crafted with a Nether Star, obsidian, and glass? |
 | - | - | - | - | multiple_choice/roblox | What is the iconic Roblox death sound? |
 | - | - | - | - | multiple_choice/science | What process do plants use to make food from sunlight? |
@@ -43,7 +44,6 @@ Typical video: 0.3 views/day
 | - | - | - | - | multiple_choice/science | What is the chemical symbol for Carbon? |
 | - | - | - | - | multiple_choice/science | What is the chemical symbol for Gold? |
 | - | - | - | - | multiple_choice/animals | Is a cow a carnivore, herbivore or omnivore? |
-| - | - | - | - | multiple_choice/animals | Is a dolphin a fish, mammal, bird, reptile or amphibian? |
 
 ## Latest comments
 
