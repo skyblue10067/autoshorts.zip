@@ -55,9 +55,9 @@ Prioritize iconic Minecraft milestone mechanics and crafting over specific mob d
 Focus science quizzes on fundamental plant biology and nature rather than solar system trivia.
 Restrict math questions strictly to multi-digit addition; avoid subtraction and percentages.
 Keep question difficulty strictly easy and universally accessible, abandoning medium-level trivia.
-Frame animal quizzes around simple 3-choice diet categories rather than crowded taxonomy questions.
-Hook viewers using direct "What..." phrasing or the proven "Quick maths: what is..." opening.
-Limit multiple-choice options to 3 or 4 choices to ensure instant readability on mobile screens.
+Frame animal quizzes around simple 3-choice diet classifications instead of crowded taxonomy lists.
+Hook viewers using direct "What..." phrasing or the proven "Quick maths: what is..." format.
+Limit multiple-choice options to 3 or 4 choices for instant mobile readability.
 Strictly exclude all content about countries, capitals, continents, and flags.
 
 ## What other quiz channels are doing
