@@ -4,6 +4,7 @@ Typical video: 0.2 views/day
 
 | Verdict | Views | Watched % | Likes | Format | Question |
 |---|---|---|---|---|---|
+| - | - | - | - | multiple_choice/minecraft | What ore is needed to upgrade diamond armor in Minecraft? |
 | - | - | - | - | true_false/history | Did woolly mammoths still exist when the Great Pyramids were being built? |
 | - | - | - | - | multiple_choice/minecraft | What item is used to tame a wild wolf in Minecraft? |
 | - | - | - | - | multiple_choice/minecraft | What block is crafted with a Nether Star, obsidian, and glass? |
@@ -43,7 +44,6 @@ Typical video: 0.2 views/day
 | - | - | - | - | multiple_choice/animals | Is a penguin a fish, mammal, bird, reptile or amphibian? |
 | - | - | - | - | multiple_choice/animals | What is a baby deer called? |
 | - | - | - | - | multiple_choice/science | What is the chemical symbol for Carbon? |
-| - | - | - | - | multiple_choice/science | What is the chemical symbol for Gold? |
 
 ## Latest comments
 
@@ -52,8 +52,8 @@ Typical video: 0.2 views/day
 ## Playbook (what the AI has learned)
 
 Prioritize iconic Minecraft milestone mechanics and crafting over specific mob drops.
-Focus science quizzes on fundamental plant biology and nature rather than solar system trivia.
-Restrict math questions strictly to multi-digit addition; avoid subtraction and percentages.
+Focus science quizzes on fundamental plant biology rather than solar system trivia.
+Restrict math questions strictly to multi-digit addition, avoiding subtraction and percentages.
 Keep question difficulty strictly easy and universally accessible, abandoning medium-level trivia.
 Frame animal quizzes around simple 3-choice diet categories rather than crowded taxonomy questions.
 Hook viewers using direct "What..." phrasing or the proven "Quick maths: what is..." opening.
