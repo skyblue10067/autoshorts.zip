@@ -4,6 +4,7 @@ Typical video: 0.2 views/day
 
 | Verdict | Views | Watched % | Likes | Format | Question |
 |---|---|---|---|---|---|
+| - | - | - | - | true_false/history | Did woolly mammoths still exist when the Great Pyramids were being built? |
 | - | - | - | - | multiple_choice/minecraft | What item is used to tame a wild wolf in Minecraft? |
 | - | - | - | - | multiple_choice/minecraft | What block is crafted with a Nether Star, obsidian, and glass? |
 | - | - | - | - | multiple_choice/roblox | What is the iconic Roblox death sound? |
@@ -43,7 +44,6 @@ Typical video: 0.2 views/day
 | - | - | - | - | multiple_choice/animals | What is a baby deer called? |
 | - | - | - | - | multiple_choice/science | What is the chemical symbol for Carbon? |
 | - | - | - | - | multiple_choice/science | What is the chemical symbol for Gold? |
-| - | - | - | - | multiple_choice/animals | Is a cow a carnivore, herbivore or omnivore? |
 
 ## Latest comments
 
@@ -55,9 +55,9 @@ Prioritize iconic Minecraft milestone mechanics and crafting over specific mob d
 Focus science quizzes on fundamental plant biology and nature rather than solar system trivia.
 Restrict math questions strictly to multi-digit addition; avoid subtraction and percentages.
 Keep question difficulty strictly easy and universally accessible, abandoning medium-level trivia.
-Frame animal quizzes around simple 3-choice diet classifications instead of crowded taxonomy lists.
-Hook viewers using direct "What..." phrasing or the proven "Quick maths: what is..." format.
-Limit multiple-choice options to 3 or 4 choices for instant mobile readability.
+Frame animal quizzes around simple 3-choice diet categories rather than crowded taxonomy questions.
+Hook viewers using direct "What..." phrasing or the proven "Quick maths: what is..." opening.
+Limit multiple-choice options to 3 or 4 choices to ensure instant readability on mobile screens.
 Strictly exclude all content about countries, capitals, continents, and flags.
 
 ## What other quiz channels are doing
