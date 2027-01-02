@@ -4,6 +4,7 @@ Typical video: 0.2 views/day
 
 | Verdict | Views | Watched % | Likes | Format | Question |
 |---|---|---|---|---|---|
+| - | - | - | - | multiple_choice/minecraft | What block forms when water hits a lava source block in Minecraft? |
 | - | - | - | - | multiple_choice/minecraft | What ore is needed to upgrade diamond armor in Minecraft? |
 | - | - | - | - | true_false/history | Did woolly mammoths still exist when the Great Pyramids were being built? |
 | - | - | - | - | multiple_choice/minecraft | What item is used to tame a wild wolf in Minecraft? |
@@ -43,7 +44,6 @@ Typical video: 0.2 views/day
 | - | - | - | - | multiple_choice/animals | Is a bear a carnivore, herbivore or omnivore? |
 | - | - | - | - | multiple_choice/animals | Is a penguin a fish, mammal, bird, reptile or amphibian? |
 | - | - | - | - | multiple_choice/animals | What is a baby deer called? |
-| - | - | - | - | multiple_choice/science | What is the chemical symbol for Carbon? |
 
 ## Latest comments
 
